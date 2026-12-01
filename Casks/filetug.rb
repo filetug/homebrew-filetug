@@ -2,25 +2,25 @@
 cask "filetug" do
   binary "filetug", target: "ft"
 
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     on_arm do
-      sha256 "ba3fe174c459e773de9918248d9f2a2f5b26646e32bfff4553a7c4c15933643b"
+      sha256 "3d337c0d72274bca6c689baf586344018c8bc27c5c9fc28e876f54199ecbcd54"
       url "https://github.com/filetug/filetug/releases/download/v#{version}/filetug_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "95e2e8600e572ee2f1541bc59b71b2e8ab24a8262f6608b56c36f6beacfe53ec"
+      sha256 "c1d159c3e4c49994b119c6cef067f0fc3fd160d6e1b103b4cfb9817a73a69cf4"
       url "https://github.com/filetug/filetug/releases/download/v#{version}/filetug_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5688c70a93ce9227deae63f9285e4e857ab0efb2c2d70f3f98f19eccdfe780c1"
+      sha256 "16ea9baa9b991ed430a70ad62736c59a3fe315d1bddc08c9e0dde24881c0c03e"
       url "https://github.com/filetug/filetug/releases/download/v#{version}/filetug_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "16e46049b2ed53f67aa224063a91c77c63d4f594958cf64c7fe6f78c5c83ce07"
+      sha256 "2343e28058622e6e08aa702e91cee29638406d0388c066000d7f679cdbfb8e48"
       url "https://github.com/filetug/filetug/releases/download/v#{version}/filetug_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -35,5 +35,5 @@ cask "filetug" do
 
   binary "filetug"
 
-  # No zap stanza required
+  zap :not_required
 end
